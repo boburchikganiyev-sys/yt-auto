@@ -1,0 +1,143 @@
+{
+ "title": "La increíble vida de Babur: del valle de Fergana al Imperio mogol",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Fergana vodiysi",
+   "narration": "Año 1483. En el valle de Fergana, en Andiyán, nace un niño llamado Zahiriddin Muhammad, al que llamarán Babur.",
+   "prompt": "Wide aerial shot of the green Fergana Valley at dawn, snow-capped mountains, a medieval walled Central Asian town with a citadel, morning mist. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 2,
+   "title": "Tug'ilish",
+   "narration": "Es descendiente de Tamerlán por su padre y de Gengis Kan por su madre.",
+   "prompt": "Interior of a 15th century Timurid palace room, carved wooden screens, oil lamps, a woman's hands gently rocking an ornate wooden cradle, warm golden light. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 3,
+   "title": "Bola shahzoda",
+   "narration": "Crece entre libros, poesía y caballos, y aprende a gobernar desde muy niño.",
+   "prompt": "A young boy prince about ten years old in Timurid clothes riding a horse across green hills, wind in his cloak, mountains behind. The prince has dark hair, no beard, wears a deep blue silk robe with a small turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 4,
+   "title": "Otasining o'limi",
+   "narration": "En 1494, su padre muere en un accidente. Babur tiene apenas once años y se convierte en rey.",
+   "prompt": "Stormy dusk over a hilltop fortress, servants gathering in torchlight, a young prince of eleven standing alone looking at the dark sky. The prince has dark hair, no beard, wears a deep blue silk robe with a small turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 5,
+   "title": "Taxtdagi bola",
+   "narration": "Los nobles dudan de él, y sus tíos quieren quitarle el trono.",
+   "prompt": "A young prince of eleven sitting on a carved wooden throne in a torchlit hall, older bearded noblemen in robes watching him with suspicious faces. The prince has dark hair, no beard, wears a deep blue silk robe with a small turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 6,
+   "title": "Samarqand orzusi",
+   "narration": "Su sueño es conquistar Samarcanda, la ciudad más brillante de Asia Central.",
+   "prompt": "Wide view of Samarkand with blue-tiled domes and tall minarets in golden light, a busy great square with merchants and horses. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 7,
+   "title": "Samarqandga kirish",
+   "narration": "A los catorce años lo intenta, y en 1497 consigue entrar en la ciudad.",
+   "prompt": "A teenage prince of fourteen leading a small cavalry through a medieval city gate at dawn, banners, dust in the air. The prince has dark hair, no beard, wears a deep blue silk robe with a small turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 8,
+   "title": "Hammasini yo'qotadi",
+   "narration": "Pero pierde Andiyán mientras conquista Samarcanda, y se queda sin ninguno de los dos reinos.",
+   "prompt": "The young king on horseback on a ridge looking back at a distant city under grey clouds, a small exhausted band of riders behind him. The prince has dark hair, no beard, wears a deep blue silk robe with a small turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 9,
+   "title": "Shayboniyxon",
+   "narration": "Un nuevo enemigo se alza: Shaybani Kan y sus ejércitos avanzan sin descanso.",
+   "prompt": "Huge army of medieval steppe cavalry riding across a dusty plain with banners, dramatic dust cloud, low sun. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 10,
+   "title": "Surgun",
+   "narration": "Sin hogar y sin ejército, Babur huye por las montañas con unos pocos fieles.",
+   "prompt": "A small group of tired riders crossing a snowy mountain pass, strong wind and snow, a young leader at the front. The prince has dark hair, no beard, wears a deep blue silk robe with a small turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 11,
+   "title": "Kobul",
+   "narration": "En 1504 cruza el Hindu Kush y conquista Kabul, su nuevo hogar.",
+   "prompt": "Riders descending from snowy mountains into a green valley with an old fortress city, sunrise light. The man has a short dark beard, wears an olive green robe and a white turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 12,
+   "title": "Bog'lar va she'rlar",
+   "narration": "En Kabul planta jardines, escribe poesía y reúne un nuevo ejército.",
+   "prompt": "A man in his thirties with a short dark beard in simple Timurid robes sitting in a garden with fruit trees and a flowing water channel, writing in a manuscript. The man has a short dark beard, wears an olive green robe and a white turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 13,
+   "title": "Yana Samarqand",
+   "narration": "Intenta recuperar Samarcanda una vez más, pero de nuevo no logra mantenerla.",
+   "prompt": "Wide medieval battle on a plain, cavalry clashing, spears and banners, clouds of dust, no gore. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 14,
+   "title": "Janubga nazar",
+   "narration": "Cierra el capítulo de Asia Central y mira hacia el sur, hacia la India.",
+   "prompt": "A king in his late thirties on horseback seen from behind on a mountain pass, looking south over a vast hazy plain with a great river at golden hour. The man has a short dark beard, wears an olive green robe and a white turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 15,
+   "title": "Qo'shin yurishi",
+   "narration": "Con cañones y mosquetes, algo nuevo en la región, marcha hacia el Indostán.",
+   "prompt": "A long column of cavalry and soldiers dragging bronze cannons across a dusty plain, banners in the wind. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 16,
+   "title": "Panipat oldidan",
+   "narration": "En 1526, en Panipat, lo espera el sultán Ibrahim Lodi con un ejército enorme.",
+   "prompt": "A vast army camp at dusk on an open plain, war elephants in the distance, countless campfires. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 17,
+   "title": "Panipat jangi",
+   "narration": "Babur usa sus cañones y su caballería, y gana en pocas horas.",
+   "prompt": "Epic wide battle shot, smoke from cannons, cavalry charging, war elephants panicking in the smoke, no gore. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 18,
+   "title": "Dehli va Agra",
+   "narration": "Delhi y Agra caen. Nace el Imperio mogol.",
+   "prompt": "A king in his forties entering a grand Indian city of red sandstone buildings on horseback, crowds, banners, morning light. The man has a short dark beard, wears an olive green robe and a white turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 19,
+   "title": "Xanua jangi",
+   "narration": "Aún debe vencer a la coalición rajput de Rana Sanga en la batalla de Khanwa.",
+   "prompt": "A Rajput cavalry army with colorful banners facing lines of artillery on a dusty field, tense moment before battle. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 20,
+   "title": "Boburnoma",
+   "narration": "En medio de las guerras escribe su vida: el Baburnama, unas memorias honestas y llenas de humanidad.",
+   "prompt": "An older man in his late forties with a greying beard writing at a low desk by an oil lamp inside a tent, parchment pages. The older man has a short greying beard, wears a simple dark red robe and a white turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 21,
+   "title": "Oxirgi kunlar",
+   "narration": "Muere en Agra en 1530, a los cuarenta y siete años.",
+   "prompt": "A quiet palace garden in Agra at dusk, the older emperor sitting alone looking at a pomegranate tree, soft warm light. The older man has a short greying beard, wears a simple dark red robe and a white turban. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 22,
+   "title": "Kobuldagi maqbara",
+   "narration": "Su deseo fue ser enterrado en Kabul, en un jardín con vistas a las montañas.",
+   "prompt": "A simple marble tomb in a terraced garden overlooking mountains in Kabul at golden hour, flowers and cypress trees. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  },
+  {
+   "n": 23,
+   "title": "Xotima",
+   "narration": "Perdió reinos, ganó un imperio y dejó un libro eterno. Esa es la historia de Babur.",
+   "prompt": "Slow aerial pull-back from the garden tomb over the valley and mountains at sunset. Cinematic historical epic film, photorealistic, 35mm, natural dramatic light, 16:9, slow smooth camera move, no text, no subtitles, no speech, no music."
+  }
+ ]
+}

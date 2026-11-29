@@ -1,0 +1,69 @@
+name: Bobur kinosi
+on:
+  workflow_dispatch:
+    inputs:
+      max_clips:
+        description: "Nechta klip yaratilsin (sinov uchun 1 qoldiring)"
+        default: "1"
+      assemble:
+        description: "Kliplardan videoni yig'ish (hammasi tayyor bo'lsa)"
+        type: boolean
+        default: false
+      upload:
+        description: "YouTube'ga yuklash (private)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: film
+  cancel-in-progress: false
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install edge-tts requests google-api-python-client google-auth
+      - name: Kliplarni yaratish (Veo)
+        if: ${{ inputs.max_clips != '0' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -o pipefail
+          mkdir -p film/out
+          python -u film/film.py gen "${{ inputs.max_clips }}" 2>&1 | tee film/out/log_gen.txt
+      - name: Kliplarni saqlash
+        if: always()
+        run: |
+          git config user.name "film-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -f film/clips film/out/log_gen.txt || true
+          git commit -m "Bobur kinosi: kliplar" || echo "no change"
+          git pull -q --rebase origin main || true
+          git push || true
+      - name: Montaj
+        if: ${{ inputs.assemble }}
+        run: |
+          set -o pipefail
+          python -u film/film.py assemble 2>&1 | tee film/out/log_asm.txt
+      - name: YouTube
+        if: ${{ inputs.upload }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PRIVACY: ${{ vars.PRIVACY || 'private' }}
+        run: python -u film/film.py upload
+      - name: Natijani saqlash
+        if: always()
+        run: |
+          git add -f film/out/ || true
+          git commit -m "Bobur kinosi: natija" || echo "no change"
+          git pull -q --rebase origin main || true
+          git push || true
